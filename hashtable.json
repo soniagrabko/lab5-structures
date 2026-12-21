@@ -1,0 +1,34 @@
+[
+    {
+        "key": "elderberry",
+        "value": 50
+    },
+    {
+        "key": "kiwi",
+        "value": 90
+    },
+    {
+        "key": "fig",
+        "value": 60
+    },
+    {
+        "key": "cherry",
+        "value": 30
+    },
+    {
+        "key": "honeydew",
+        "value": 80
+    },
+    {
+        "key": "grape",
+        "value": 70
+    },
+    {
+        "key": "date",
+        "value": 40
+    },
+    {
+        "key": "apple",
+        "value": 100
+    }
+]
